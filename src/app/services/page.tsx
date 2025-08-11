@@ -82,6 +82,7 @@ export default function ServicesPage() {
             src="/images/property-1.png" 
             alt="Luxury Property Services" 
             fill
+            sizes="100vw"
             className="object-cover"
             priority
           />

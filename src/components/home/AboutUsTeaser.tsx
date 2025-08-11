@@ -26,6 +26,7 @@ const AboutUsTeaser = () => {
                   alt="Founder of Dubai Signature Estates"
                   className="object-cover"
                   fill
+                  sizes="(max-width: 640px) 100vw, 300px"
                   priority
                   onError={() => {
                     console.log("Error loading founder portrait");

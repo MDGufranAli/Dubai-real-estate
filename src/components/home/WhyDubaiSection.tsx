@@ -147,6 +147,7 @@ const WhyDubaiSection = () => {
                     alt="Dubai Skyline" 
                     className="object-cover"
                     fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
                     priority
                     onError={() => {
                       console.log("Error loading Dubai skyline image");
